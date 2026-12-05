@@ -16,7 +16,7 @@
       "url": "https://github.com/tj"
     },
     "stars": 0,
-    "downloads": 3301788372
+    "downloads": 3301110938
   },
   {
     "id": "cac",
@@ -35,7 +35,7 @@
       "url": "https://github.com/egoist"
     },
     "stars": 0,
-    "downloads": 303009129
+    "downloads": 302958751
   },
   {
     "id": "Yargs",
@@ -54,7 +54,7 @@
       "url": "https://github.com/yargs"
     },
     "stars": 0,
-    "downloads": 1666380339
+    "downloads": 1666483545
   },
   {
     "id": "prompts",
@@ -73,7 +73,7 @@
       "url": "https://github.com/terkelg"
     },
     "stars": 0,
-    "downloads": 411335216
+    "downloads": 411290368
   },
   {
     "id": "@clack/prompts",
@@ -92,7 +92,7 @@
       "url": "https://github.com/bombshell-dev"
     },
     "stars": 0,
-    "downloads": 204011428
+    "downloads": 204751637
   },
   {
     "id": "Inquirer.js",
@@ -111,7 +111,7 @@
       "url": "https://github.com/SBoudrias"
     },
     "stars": 0,
-    "downloads": 282141395
+    "downloads": 282742932
   },
   {
     "id": "Enquirer",
@@ -130,7 +130,7 @@
       "url": "https://github.com/jonschlinkert"
     },
     "stars": 0,
-    "downloads": 213127997
+    "downloads": 212383477
   },
   {
     "id": "figlet",
@@ -149,7 +149,7 @@
       "url": "https://github.com/patorjk"
     },
     "stars": 0,
-    "downloads": 12483980
+    "downloads": 12432127
   },
   {
     "id": "picocolors",
@@ -168,7 +168,7 @@
       "url": "https://github.com/alexeyraspopov"
     },
     "stars": 0,
-    "downloads": 1495478586
+    "downloads": 1497327671
   },
   {
     "id": "ansis",
@@ -187,7 +187,7 @@
       "url": "https://github.com/webdiscus"
     },
     "stars": 0,
-    "downloads": 269093765
+    "downloads": 269884802
   },
   {
     "id": "vite",
@@ -206,7 +206,7 @@
       "url": "https://github.com/yyx990803"
     },
     "stars": 0,
-    "downloads": 1213521182
+    "downloads": 1216988759
   },
   {
     "id": "esbuild",
@@ -225,7 +225,7 @@
       "url": "https://github.com/evanw"
     },
     "stars": 0,
-    "downloads": 1861836119
+    "downloads": 1862424736
   },
   {
     "id": "unbuild",
@@ -244,7 +244,7 @@
       "url": "https://github.com/unjs"
     },
     "stars": 0,
-    "downloads": 1594721
+    "downloads": 1604548
   },
   {
     "id": "rollup",
@@ -263,7 +263,7 @@
       "url": "https://github.com/rollup"
     },
     "stars": 0,
-    "downloads": 717788889
+    "downloads": 717425766
   },
   {
     "id": "rolldown",
@@ -282,7 +282,7 @@
       "url": "https://github.com/rolldown/"
     },
     "stars": 0,
-    "downloads": 767799112
+    "downloads": 771879792
   },
   {
     "id": "tsup",
@@ -301,7 +301,7 @@
       "url": "https://github.com/egoist"
     },
     "stars": 0,
-    "downloads": 55455739
+    "downloads": 55463537
   },
   {
     "id": "tsdown",
@@ -320,7 +320,7 @@
       "url": "https://github.com/sxzz"
     },
     "stars": 0,
-    "downloads": 31780672
+    "downloads": 31872400
   },
   {
     "id": "parcel",
@@ -339,7 +339,7 @@
       "url": "https://github.com/parcel-bundler"
     },
     "stars": 0,
-    "downloads": 1736898
+    "downloads": 1720976
   },
   {
     "id": "turborepo",
@@ -358,7 +358,7 @@
       "url": "https://github.com/vercel"
     },
     "stars": 0,
-    "downloads": 202677696
+    "downloads": 202940431
   },
   {
     "id": "Rspack",
@@ -377,7 +377,7 @@
       "url": "https://github.com/web-infra-dev"
     },
     "stars": 0,
-    "downloads": 53279623
+    "downloads": 53326536
   },
   {
     "id": "Rsbuild",
@@ -396,7 +396,7 @@
       "url": "https://github.com/web-infra-dev"
     },
     "stars": 0,
-    "downloads": 11170912
+    "downloads": 11197245
   },
   {
     "id": "Rslib",
@@ -415,7 +415,7 @@
       "url": "https://github.com/web-infra-dev"
     },
     "stars": 0,
-    "downloads": 1868659
+    "downloads": 1872953
   },
   {
     "id": "iconify",
@@ -434,7 +434,7 @@
       "url": "https://github.com/cyberalien"
     },
     "stars": 0,
-    "downloads": 7812085
+    "downloads": 7809291
   },
   {
     "id": "Icons",
@@ -482,7 +482,7 @@
       "url": "https://github.com/lucide-icons"
     },
     "stars": 0,
-    "downloads": 11293827
+    "downloads": 11341206
   },
   {
     "id": "Simple Icon",
@@ -501,7 +501,7 @@
       "url": "https://github.com/simple-icons"
     },
     "stars": 0,
-    "downloads": 11981503
+    "downloads": 11976505
   },
   {
     "id": "Feather Icon",
@@ -520,7 +520,7 @@
       "url": "https://github.com/feathericons"
     },
     "stars": 0,
-    "downloads": 1296721
+    "downloads": 1295678
   },
   {
     "id": "Font Awesome",
@@ -539,7 +539,7 @@
       "url": "https://github.com/FortAwesome"
     },
     "stars": 0,
-    "downloads": 2159776
+    "downloads": 2155426
   },
   {
     "id": "Yesicon",
@@ -609,7 +609,7 @@
       "url": "https://github.com/jlmakes"
     },
     "stars": 0,
-    "downloads": 83371
+    "downloads": 85985
   },
   {
     "id": "Scroll Magic",
@@ -628,7 +628,7 @@
       "url": "https://github.com/janpaepke"
     },
     "stars": 0,
-    "downloads": 164283
+    "downloads": 159243
   },
   {
     "id": "Rellax",
@@ -647,7 +647,7 @@
       "url": "https://github.com/moeamaya"
     },
     "stars": 0,
-    "downloads": 106262
+    "downloads": 106009
   },
   {
     "id": "Animate.css",
@@ -666,7 +666,7 @@
       "url": "https://github.com/warengonzaga"
     },
     "stars": 0,
-    "downloads": 3459300
+    "downloads": 3438063
   },
   {
     "id": "Animate On Scroll",
@@ -685,7 +685,7 @@
       "url": "https://github.com/michalsnik"
     },
     "stars": 0,
-    "downloads": 1362491
+    "downloads": 1342562
   },
   {
     "id": "Wow.js",
@@ -704,7 +704,7 @@
       "url": "https://github.com/graingert"
     },
     "stars": 0,
-    "downloads": 25252
+    "downloads": 25407
   },
   {
     "id": "Three.js",
@@ -723,7 +723,7 @@
       "url": "https://github.com/mrdoob"
     },
     "stars": 0,
-    "downloads": 164104007
+    "downloads": 164597220
   },
   {
     "id": "GSAP",
@@ -742,7 +742,7 @@
       "url": "https://github.com/greensock"
     },
     "stars": 0,
-    "downloads": 36112290
+    "downloads": 36163685
   },
   {
     "id": "lottie-web",
@@ -761,7 +761,7 @@
       "url": "https://github.com/airbnb"
     },
     "stars": 0,
-    "downloads": 45203755
+    "downloads": 45011509
   },
   {
     "id": "Sass / SCSS",
@@ -780,7 +780,7 @@
       "url": "https://github.com/sass"
     },
     "stars": 0,
-    "downloads": 189697958
+    "downloads": 189241790
   },
   {
     "id": "PostCSS",
@@ -799,7 +799,7 @@
       "url": "https://github.com/ai"
     },
     "stars": 0,
-    "downloads": 1849828321
+    "downloads": 1850726487
   },
   {
     "id": "CSS Modules",
@@ -818,7 +818,7 @@
       "url": "https://github.com/css-modules"
     },
     "stars": 0,
-    "downloads": 1562
+    "downloads": 1641
   },
   {
     "id": "UnoCSS",
@@ -837,7 +837,7 @@
       "url": "https://github.com/antfu"
     },
     "stars": 0,
-    "downloads": 3551744
+    "downloads": 3570563
   },
   {
     "id": "Less",
@@ -856,7 +856,7 @@
       "url": "https://github.com/less"
     },
     "stars": 0,
-    "downloads": 62565454
+    "downloads": 62363693
   },
   {
     "id": "Aceternity UI",
@@ -891,7 +891,7 @@
       "url": "https://github.com/primefaces"
     },
     "stars": 0,
-    "downloads": 421
+    "downloads": 420
   },
   {
     "id": "Magic UI",
@@ -927,7 +927,7 @@
       "url": "https://github.com/tailwindlabs"
     },
     "stars": 0,
-    "downloads": 792407515
+    "downloads": 793312902
   },
   {
     "id": "Preline UI",
@@ -946,7 +946,7 @@
       "url": "https://github.com/htmlstreamofficial"
     },
     "stars": 0,
-    "downloads": 367940
+    "downloads": 369040
   },
   {
     "id": "Shadcn-vue",
@@ -965,7 +965,7 @@
       "url": "https://github.com/unovue"
     },
     "stars": 0,
-    "downloads": 0
+    "downloads": 598823
   },
   {
     "id": "Flowbite",
@@ -1039,7 +1039,7 @@
       "url": "https://github.com/themeselection"
     },
     "stars": 0,
-    "downloads": 52593
+    "downloads": 0
   },
   {
     "id": "merakiui",
@@ -1075,7 +1075,7 @@
       "url": "https://github.com/Musharofchy"
     },
     "stars": 0,
-    "downloads": 0
+    "downloads": 67850
   },
   {
     "id": "vuejs",
@@ -1132,7 +1132,7 @@
       "url": "https://github.com/posva"
     },
     "stars": 0,
-    "downloads": 5278244
+    "downloads": 0
   },
   {
     "id": "Pinia",
@@ -1170,7 +1170,7 @@
       "url": "https://github.com/yyx990803"
     },
     "stars": 0,
-    "downloads": 0
+    "downloads": 9469981
   },
   {
     "id": "pinia-plugin-persistedstate",
@@ -1246,7 +1246,7 @@
       "url": "https://github.com/vuejs"
     },
     "stars": 0,
-    "downloads": 41522327
+    "downloads": 0
   },
   {
     "id": "vite-plugin-vue-devtools",
@@ -1341,7 +1341,7 @@
       "url": "https://github.com/lmiller1990"
     },
     "stars": 0,
-    "downloads": 0
+    "downloads": 31869496
   },
   {
     "id": "motion-vue",
@@ -1379,7 +1379,7 @@
       "url": "https://github.com/MorevM"
     },
     "stars": 0,
-    "downloads": 45926
+    "downloads": 0
   },
   {
     "id": "animated-vue",
@@ -1436,7 +1436,7 @@
       "url": "https://github.com/antfu"
     },
     "stars": 0,
-    "downloads": 0
+    "downloads": 85851380
   },
   {
     "id": "Vue Icons",
@@ -1493,7 +1493,7 @@
       "url": "https://github.com/murongg"
     },
     "stars": 0,
-    "downloads": 82031
+    "downloads": 0
   },
   {
     "id": "vue3-cookies",
@@ -1588,7 +1588,7 @@
       "url": "https://github.com/antfu"
     },
     "stars": 0,
-    "downloads": 0
+    "downloads": 8824258
   },
   {
     "id": "vue-observe-visibility",
@@ -1607,7 +1607,7 @@
       "url": "https://github.com/Akryum"
     },
     "stars": 0,
-    "downloads": 1974506
+    "downloads": 0
   },
   {
     "id": "portal-vue",
@@ -1721,7 +1721,7 @@
       "url": "https://github.com/benjamincanac"
     },
     "stars": 0,
-    "downloads": 4716138
+    "downloads": 0
   },
   {
     "id": "primevue",
@@ -1759,7 +1759,7 @@
       "url": "https://github.com/quasarframework"
     },
     "stars": 0,
-    "downloads": 0
+    "downloads": 2467434
   },
   {
     "id": "vuetify",
@@ -1835,7 +1835,7 @@
       "url": "https://github.com/tusen-ai"
     },
     "stars": 0,
-    "downloads": 910370
+    "downloads": 0
   },
   {
     "id": "Daisy UI",
@@ -1854,7 +1854,7 @@
       "url": "https://github.com/saadeghi"
     },
     "stars": 0,
-    "downloads": 0
+    "downloads": 6236149
   },
   {
     "id": "Flowbite",
@@ -1949,7 +1949,7 @@
       "url": "https://github.com/hannoeru"
     },
     "stars": 0,
-    "downloads": 361340
+    "downloads": 0
   },
   {
     "id": "rollup-plugin-visualizer",
@@ -2006,7 +2006,7 @@
       "url": "https://github.com/unplugin"
     },
     "stars": 0,
-    "downloads": 0
+    "downloads": 10955143
   },
   {
     "id": "vite-plugin-style-import",
@@ -2063,7 +2063,7 @@
       "url": "https://github.com/anncwb"
     },
     "stars": 0,
-    "downloads": 424171
+    "downloads": 0
   },
   {
     "id": "vite-plugin-html",
@@ -2101,7 +2101,7 @@
       "url": "https://github.com/anncwb"
     },
     "stars": 0,
-    "downloads": 0
+    "downloads": 3159308
   },
   {
     "id": "vite-plugin-imagemin",
@@ -2177,7 +2177,7 @@
       "url": "https://github.com/anncwb"
     },
     "stars": 0,
-    "downloads": 55987
+    "downloads": 0
   },
   {
     "id": "@vitejs/plugin-legacy",
@@ -2272,7 +2272,7 @@
       "url": "https://github.com/sindresorhus"
     },
     "stars": 0,
-    "downloads": 0
+    "downloads": 1857229864
   },
   {
     "id": "glob",
@@ -2348,7 +2348,7 @@
       "url": "https://github.com/vitest-dev"
     },
     "stars": 0,
-    "downloads": 813078729
+    "downloads": 0
   },
   {
     "id": "rstest",
@@ -2424,7 +2424,7 @@
       "url": "https://github.com/toss"
     },
     "stars": 0,
-    "downloads": 0
+    "downloads": 380442161
   },
   {
     "id": "radash",
@@ -2481,7 +2481,7 @@
       "url": "https://github.com/pi0"
     },
     "stars": 0,
-    "downloads": 1118912217
+    "downloads": 0
   },
   {
     "id": "unconfig",
@@ -2538,7 +2538,7 @@
       "url": "https://github.com/pi0"
     },
     "stars": 0,
-    "downloads": 0
+    "downloads": 171032436
   },
   {
     "id": "ofetch",
